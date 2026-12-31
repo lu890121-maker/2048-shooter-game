@@ -1,0 +1,19 @@
+{
+  "description": "2048 射击：数字合成（微信小游戏）",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true,
+    "nodeModules": false,
+    "autoAudits": false,
+    "compileHotReLoad": true
+  },
+  "compileType": "game",
+  "libVersion": "3.4.0",
+  "appid": "wxe282c44eac946247",
+  "projectname": "2048-shooter-number-match",
+  "condition": {}
+}
